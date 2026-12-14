@@ -158,5 +158,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237230-61d182fc/community"
+  },
+  {
+    "submission_id": "1797237233-3a841df6",
+    "method": "PLUR",
+    "backbone": "GPT-5-mini",
+    "domain": "Office",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/e9dea2f",
+    "verification_status": "community",
+    "predictions_sha256": "e79eeaba4dbffec2c95632627f2ef1109f2c12eab52e179fe9f1452cc415a7d8",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797237234,
+    "u": 83.8,
+    "a": 35.7,
+    "f": 4.5,
+    "mgs": 51.5,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237233-3a841df6/community"
   }
 ]
