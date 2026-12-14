@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "submission_id": "1797237172-2dda8fa9",
+    "method": "PLUR",
+    "backbone": "GPT-4o-mini",
+    "domain": "Medical",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/e9dea2f",
+    "verification_status": "community",
+    "predictions_sha256": "d17b8f653843a4c596d66566867b3d12cd35cb2ad654df1b535bf2418f66728a",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797237174,
+    "u": 51.0,
+    "a": 52.1,
+    "f": 6.8,
+    "mgs": 22.8,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237172-2dda8fa9/community"
+  }
+]
