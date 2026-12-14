@@ -458,5 +458,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797269052-b35819f8/community"
+  },
+  {
+    "submission_id": "1797269085-f33da253",
+    "method": "PLUR",
+    "backbone": "Llama-4-Maverick",
+    "domain": "Medical",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/2244fd1",
+    "verification_status": "community",
+    "predictions_sha256": "1cca97ac7ef47bf7408a0cb54fd3ff564a0ea20f8427c974b145fdceb74789e7",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797269085,
+    "u": 81.9,
+    "a": 48.4,
+    "f": 18.6,
+    "mgs": 34.4,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797269085-f33da253/community"
   }
 ]
