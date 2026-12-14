@@ -258,5 +258,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797268896-49014934/community"
+  },
+  {
+    "submission_id": "1797268929-63a660e2",
+    "method": "PLUR",
+    "backbone": "Deepseek-V4-Pro",
+    "domain": "Education",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/2244fd1",
+    "verification_status": "community",
+    "predictions_sha256": "1cf76bec8130135a3aa1b755f99e004bbe70dc1c1779abb39b7cf042eb8bc2f9",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797268930,
+    "u": 42.8,
+    "a": 7.8,
+    "f": 16.7,
+    "mgs": 32.9,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797268929-63a660e2/community"
   }
 ]
