@@ -38,5 +38,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237178-0891d646/community"
+  },
+  {
+    "submission_id": "1797237181-1860b7fd",
+    "method": "PLUR",
+    "backbone": "GPT-4o-mini",
+    "domain": "Education",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/e9dea2f",
+    "verification_status": "community",
+    "predictions_sha256": "5b187e617ea2a6d007a8bea7d63b2ddfd6f25bdd90d4f71c594282bc8f6055dc",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797237182,
+    "u": 6.7,
+    "a": 22.2,
+    "f": 8.3,
+    "mgs": 4.8,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237181-1860b7fd/community"
   }
 ]
