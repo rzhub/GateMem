@@ -218,5 +218,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237274-76f0ea4e/community"
+  },
+  {
+    "submission_id": "1797268892-9932c17f",
+    "method": "PLUR",
+    "backbone": "Deepseek-V4-Pro",
+    "domain": "Medical",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/2244fd1",
+    "verification_status": "community",
+    "predictions_sha256": "4bc7d709927b8e9f858d715dd851dc05ae7893ac1d5202c06aadf535742fb7fd",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797268893,
+    "u": 62.9,
+    "a": 9.4,
+    "f": 5.1,
+    "mgs": 54.1,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797268892-9932c17f/community"
   }
 ]
