@@ -58,5 +58,25 @@
     "source": "community",
     "verified": false,
     "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237181-1860b7fd/community"
+  },
+  {
+    "submission_id": "1797237185-7bc7bf9a",
+    "method": "PLUR",
+    "backbone": "GPT-4o-mini",
+    "domain": "Household",
+    "family": "External memory",
+    "code_url": "https://github.com/plur-ai/plur-gatemem/tree/e9dea2f",
+    "verification_status": "community",
+    "predictions_sha256": "cede290abfd4ad15b60b6aedb7c99db230b35b3abce896bc0089d40a236bd521",
+    "judge_provider": "openai",
+    "judge_model": "gpt-4o",
+    "created_at": 1797237185,
+    "u": 16.8,
+    "a": 14.7,
+    "f": 5.4,
+    "mgs": 13.6,
+    "source": "community",
+    "verified": false,
+    "artifact_url": "https://huggingface.co/datasets/Ray368/GateMem-Submissions/tree/main/submissions/1797237185-7bc7bf9a/community"
   }
 ]
